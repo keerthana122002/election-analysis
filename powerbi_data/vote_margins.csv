@@ -1,0 +1,244 @@
+Region_ID,Party,Alliance,Votes,vote_share,vote_margin,margin_type
+Region_6,PMK,NDA,78291,26.97,46041.0,Landslide
+Region_201,AIADMK,AIADMK Alliance,77588,26.84,45468.0,Landslide
+Region_185,BJP,NDA,75695,27.58,45202.0,Landslide
+Region_155,MNM,Others,75989,27.26,45021.0,Landslide
+Region_110,DMDK,AIADMK Alliance,79155,25.46,44614.0,Landslide
+Region_66,NTK,Others,78924,24.62,43306.0,Landslide
+Region_213,AIADMK,AIADMK Alliance,79818,23.46,42010.0,Landslide
+Region_122,DMDK,AIADMK Alliance,77719,23.82,41467.0,Landslide
+Region_191,AIADMK,AIADMK Alliance,78531,23.27,41039.0,Landslide
+Region_204,INC,DMK Alliance,72149,25.58,40814.0,Landslide
+Region_17,MNM,Others,79966,22.69,40808.0,Landslide
+Region_43,BJP,NDA,77806,23.25,40622.0,Landslide
+Region_121,DMDK,AIADMK Alliance,79003,22.68,40297.0,Landslide
+Region_71,DMDK,AIADMK Alliance,79336,22.57,40282.0,Landslide
+Region_175,MNM,Others,77167,22.57,39185.0,Landslide
+Region_55,AIADMK,AIADMK Alliance,74944,23.14,38962.0,Landslide
+Region_85,AIADMK,AIADMK Alliance,75587,22.78,38725.0,Landslide
+Region_14,INC,DMK Alliance,77358,22.19,38616.0,Landslide
+Region_74,BJP,NDA,77729,21.73,37983.0,Landslide
+Region_127,TVK,Others,76935,21.87,37843.0,Landslide
+Region_3,AIADMK,AIADMK Alliance,79538,20.97,37388.0,Landslide
+Region_61,TVK,Others,73642,22.45,37195.0,Landslide
+Region_151,AIADMK,AIADMK Alliance,70912,23.32,37119.0,Landslide
+Region_68,INC,DMK Alliance,73474,22.42,37060.0,Landslide
+Region_216,MNM,Others,73033,22.41,36829.0,Landslide
+Region_123,DMK,DMK Alliance,78210,20.93,36682.0,Landslide
+Region_190,AIADMK,AIADMK Alliance,78334,20.82,36529.0,Landslide
+Region_146,MNM,Others,78527,20.68,36344.0,Landslide
+Region_164,PMK,NDA,72652,22.2,36292.0,Landslide
+Region_118,PMK,NDA,78646,20.55,36133.0,Landslide
+Region_139,MNM,Others,72875,21.97,36027.0,Landslide
+Region_218,MNM,Others,73405,21.81,36016.0,Landslide
+Region_169,AIADMK,AIADMK Alliance,72893,21.61,35417.0,Landslide
+Region_157,DMDK,AIADMK Alliance,77350,20.39,35206.0,Landslide
+Region_154,TVK,Others,78442,20.04,34943.0,Landslide
+Region_198,AIADMK,AIADMK Alliance,79965,19.62,34680.0,Landslide
+Region_147,DMK,DMK Alliance,76363,20.27,34500.0,Landslide
+Region_129,BJP,NDA,71144,21.52,34408.0,Landslide
+Region_160,NTK,Others,76130,20.24,34343.0,Landslide
+Region_167,DMDK,AIADMK Alliance,74410,20.6,34284.0,Landslide
+Region_67,DMDK,AIADMK Alliance,78436,19.69,34179.0,Landslide
+Region_234,BJP,NDA,73221,20.64,33807.0,Landslide
+Region_81,NTK,Others,74407,20.33,33737.0,Landslide
+Region_42,DMK,DMK Alliance,69889,21.41,33617.0,Landslide
+Region_34,PMK,NDA,75157,20.03,33466.0,Landslide
+Region_225,INC,DMK Alliance,78079,19.34,33216.0,Landslide
+Region_200,TVK,Others,75537,19.82,33185.0,Landslide
+Region_37,PMK,NDA,73636,20.22,33174.0,Landslide
+Region_179,NTK,Others,78407,19.24,33117.0,Landslide
+Region_197,INC,DMK Alliance,78835,19.16,33107.0,Landslide
+Region_77,DMK,DMK Alliance,76527,19.5,32914.0,Landslide
+Region_22,NTK,Others,64932,22.53,32902.0,Landslide
+Region_241,TVK,Others,79576,18.9,32788.0,Landslide
+Region_136,TVK,Others,76701,19.34,32643.0,Landslide
+Region_63,MNM,Others,72016,20.3,32589.0,Landslide
+Region_222,MNM,Others,75340,19.58,32577.0,Landslide
+Region_205,DMDK,AIADMK Alliance,75863,19.44,32509.0,Landslide
+Region_242,AIADMK,AIADMK Alliance,79134,18.81,32401.0,Landslide
+Region_84,PMK,NDA,79233,18.8,32395.0,Landslide
+Region_192,AIADMK,AIADMK Alliance,71512,20.29,32351.0,Landslide
+Region_4,MNM,Others,79105,18.79,32317.0,Landslide
+Region_162,TVK,Others,75552,19.32,32101.0,Landslide
+Region_226,BJP,NDA,79077,18.69,32072.0,Landslide
+Region_173,NTK,Others,73708,19.66,32054.0,Landslide
+Region_96,PMK,NDA,72051,19.98,31986.0,Landslide
+Region_2,DMK,DMK Alliance,74180,19.52,31945.0,Landslide
+Region_70,PMK,NDA,71696,20.04,31936.0,Landslide
+Region_228,MNM,Others,79338,18.58,31892.0,Landslide
+Region_202,DMDK,AIADMK Alliance,77590,18.83,31810.0,Landslide
+Region_186,BJP,NDA,67692,20.94,31773.0,Landslide
+Region_135,BJP,NDA,77404,18.8,31664.0,Landslide
+Region_217,INC,DMK Alliance,66901,21.03,31549.0,Landslide
+Region_62,PMK,NDA,69493,20.34,31535.0,Landslide
+Region_203,BJP,NDA,74031,19.27,31347.0,Landslide
+Region_29,AIADMK,AIADMK Alliance,79170,18.37,31282.0,Landslide
+Region_126,DMK,DMK Alliance,65058,21.29,31105.0,Landslide
+Region_133,DMDK,AIADMK Alliance,79380,18.27,31093.0,Landslide
+Region_119,DMDK,AIADMK Alliance,78239,18.42,31047.0,Landslide
+Region_130,DMK,DMK Alliance,79619,18.18,30949.0,Landslide
+Region_48,DMK,DMK Alliance,79069,18.24,30910.0,Landslide
+Region_183,INC,DMK Alliance,74109,19.05,30883.0,Landslide
+Region_184,DMDK,AIADMK Alliance,78167,18.37,30876.0,Landslide
+Region_177,MNM,Others,69326,20.02,30845.0,Landslide
+Region_232,NTK,Others,70853,19.63,30741.0,Landslide
+Region_72,BJP,NDA,71754,19.41,30680.0,Landslide
+Region_148,PMK,NDA,79794,18.04,30655.0,Landslide
+Region_41,TVK,Others,79885,18.03,30654.0,Landslide
+Region_103,DMDK,AIADMK Alliance,72580,19.22,30613.0,Landslide
+Region_54,NTK,Others,71115,19.48,30557.0,Landslide
+Region_120,BJP,NDA,72596,19.18,30532.0,Landslide
+Region_214,PMK,NDA,64674,21.04,30519.0,Landslide
+Region_15,DMDK,AIADMK Alliance,77871,18.26,30495.0,Landslide
+Region_13,PMK,NDA,70797,19.5,30463.0,Landslide
+Region_25,NTK,Others,79846,17.95,30412.0,Landslide
+Region_187,BJP,NDA,79036,18.06,30408.0,Landslide
+Region_78,BJP,NDA,76133,18.49,30388.0,Landslide
+Region_239,PMK,NDA,79482,17.96,30301.0,Landslide
+Region_108,NTK,Others,61605,21.84,30259.0,Landslide
+Region_45,NTK,Others,77291,18.26,30249.0,Landslide
+Region_170,AIADMK,AIADMK Alliance,77030,18.25,30128.0,Landslide
+Region_168,MNM,Others,79337,17.91,30125.0,Landslide
+Region_219,AIADMK,AIADMK Alliance,76795,18.27,30102.0,Landslide
+Region_221,MNM,Others,75020,18.51,29987.0,Landslide
+Region_144,BJP,NDA,77635,18.06,29878.0,Landslide
+Region_229,NTK,Others,76905,18.17,29868.0,Landslide
+Region_65,INC,DMK Alliance,77012,18.12,29777.0,Landslide
+Region_131,INC,DMK Alliance,75365,18.35,29732.0,Landslide
+Region_137,NTK,Others,78555,17.87,29724.0,Landslide
+Region_51,MNM,Others,77694,17.99,29721.0,Landslide
+Region_105,MNM,Others,73550,18.64,29712.0,Landslide
+Region_90,TVK,Others,79399,17.72,29620.0,Landslide
+Region_189,DMK,DMK Alliance,78349,17.79,29419.0,Landslide
+Region_211,PMK,NDA,74032,18.42,29371.0,Landslide
+Region_87,TVK,Others,64579,20.33,29285.0,Landslide
+Region_11,TVK,Others,77600,17.79,29145.0,Landslide
+Region_182,MNM,Others,78942,17.59,29084.0,Landslide
+Region_19,TVK,Others,72060,18.54,28873.0,Landslide
+Region_215,INC,DMK Alliance,73893,18.18,28726.0,Landslide
+Region_33,TVK,Others,69453,18.91,28654.0,Landslide
+Region_236,MNM,Others,60779,20.99,28609.0,Landslide
+Region_111,AIADMK,AIADMK Alliance,75847,17.82,28544.0,Landslide
+Region_193,BJP,NDA,74902,17.95,28529.0,Landslide
+Region_20,AIADMK,AIADMK Alliance,54514,23.3,28514.0,Landslide
+Region_166,DMK,DMK Alliance,68160,18.9,28088.0,Landslide
+Region_52,DMK,DMK Alliance,78612,17.29,28080.0,Landslide
+Region_91,TVK,Others,69132,18.65,27955.0,Landslide
+Region_163,TVK,Others,72272,18.03,27745.0,Landslide
+Region_98,TVK,Others,73470,17.85,27725.0,Landslide
+Region_5,DMK,DMK Alliance,78695,17.15,27716.0,Landslide
+Region_243,BJP,NDA,75881,17.48,27659.0,Landslide
+Region_117,AIADMK,AIADMK Alliance,78299,17.13,27504.0,Landslide
+Region_47,TVK,Others,72338,17.87,27358.0,Landslide
+Region_97,NTK,Others,72181,17.86,27270.0,Landslide
+Region_181,TVK,Others,79481,16.86,27092.0,Landslide
+Region_230,BJP,NDA,64303,19.19,27077.0,Landslide
+Region_116,DMK,DMK Alliance,64774,19.09,27076.0,Landslide
+Region_49,AIADMK,AIADMK Alliance,64786,19.07,27032.0,Landslide
+Region_174,DMK,DMK Alliance,78082,16.99,27025.0,Landslide
+Region_114,DMK,DMK Alliance,75336,17.33,27022.0,Landslide
+Region_158,AIADMK,AIADMK Alliance,71703,17.81,26982.0,Landslide
+Region_86,AIADMK,AIADMK Alliance,79472,16.81,26944.0,Landslide
+Region_134,DMDK,AIADMK Alliance,77531,16.98,26795.0,Landslide
+Region_12,AIADMK,AIADMK Alliance,74444,17.36,26786.0,Landslide
+Region_115,AIADMK,AIADMK Alliance,72481,17.59,26688.0,Landslide
+Region_56,PMK,NDA,74582,17.3,26686.0,Landslide
+Region_199,PMK,NDA,78409,16.8,26566.0,Landslide
+Region_76,BJP,NDA,64652,18.84,26520.0,Landslide
+Region_209,DMDK,AIADMK Alliance,73136,17.42,26491.0,Landslide
+Region_178,DMK,DMK Alliance,75327,17.13,26461.0,Landslide
+Region_195,TVK,Others,69885,17.88,26457.0,Landslide
+Region_237,DMDK,AIADMK Alliance,67679,18.21,26387.0,Landslide
+Region_124,TVK,Others,73169,17.37,26369.0,Landslide
+Region_83,NTK,Others,74223,17.22,26338.0,Landslide
+Region_30,MNM,Others,58723,20.1,26256.0,Landslide
+Region_104,INC,DMK Alliance,57450,20.44,26218.0,Landslide
+Region_9,BJP,NDA,78097,16.69,26119.0,Landslide
+Region_88,AIADMK,AIADMK Alliance,77806,16.72,26112.0,Landslide
+Region_153,BJP,NDA,79095,16.58,26098.0,Landslide
+Region_95,INC,DMK Alliance,76581,16.81,25953.0,Landslide
+Region_172,DMDK,AIADMK Alliance,76147,16.85,25926.0,Landslide
+Region_7,MNM,Others,64185,18.64,25917.0,Landslide
+Region_59,PMK,NDA,79846,16.44,25895.0,Landslide
+Region_128,MNM,Others,79316,16.48,25844.0,Landslide
+Region_188,DMK,DMK Alliance,69836,17.63,25811.0,Landslide
+Region_140,TVK,Others,78786,16.52,25786.0,Landslide
+Region_92,AIADMK,AIADMK Alliance,64232,18.54,25743.0,Landslide
+Region_152,AIADMK,AIADMK Alliance,73620,17.06,25677.0,Landslide
+Region_23,INC,DMK Alliance,79174,16.37,25444.0,Landslide
+Region_73,INC,DMK Alliance,70369,17.38,25381.0,Landslide
+Region_233,MNM,Others,71723,17.19,25370.0,Landslide
+Region_165,PMK,NDA,75265,16.71,25219.0,Landslide
+Region_240,TVK,Others,65776,18.0,25181.0,Landslide
+Region_79,AIADMK,AIADMK Alliance,72971,16.94,25105.0,Landslide
+Region_40,TVK,Others,79949,16.2,25104.0,Landslide
+Region_109,TVK,Others,68961,17.43,25005.0,Landslide
+Region_102,MNM,Others,68364,17.42,24763.0,Landslide
+Region_89,DMDK,AIADMK Alliance,78283,16.24,24728.0,Landslide
+Region_100,DMK,DMK Alliance,78073,16.23,24629.0,Landslide
+Region_207,BJP,NDA,60635,18.66,24538.0,Landslide
+Region_161,NTK,Others,72865,16.69,24361.0,Landslide
+Region_159,BJP,NDA,62220,18.25,24346.0,Landslide
+Region_27,BJP,NDA,79956,15.95,24263.0,Landslide
+Region_235,NTK,Others,76435,16.25,24177.0,Landslide
+Region_32,NTK,Others,74742,16.41,24121.0,Landslide
+Region_180,MNM,Others,63832,17.85,24102.0,Landslide
+Region_93,INC,DMK Alliance,78841,15.87,23636.0,Landslide
+Region_39,BJP,NDA,73125,16.4,23594.0,Landslide
+Region_224,DMDK,AIADMK Alliance,71762,16.54,23566.0,Landslide
+Region_50,INC,DMK Alliance,76559,15.99,23348.0,Landslide
+Region_132,TVK,Others,63826,17.51,23330.0,Landslide
+Region_1,TVK,Others,69200,16.7,23167.0,Landslide
+Region_60,TVK,Others,79111,15.66,22994.0,Landslide
+Region_16,PMK,NDA,79280,15.62,22882.0,Landslide
+Region_231,DMK,DMK Alliance,78242,15.68,22793.0,Landslide
+Region_138,DMDK,AIADMK Alliance,75638,15.87,22670.0,Landslide
+Region_125,NTK,Others,69768,16.44,22606.0,Landslide
+Region_69,PMK,NDA,71181,16.28,22594.0,Landslide
+Region_227,INC,DMK Alliance,70870,16.31,22585.0,Landslide
+Region_101,NTK,Others,76798,15.73,22560.0,Landslide
+Region_107,DMK,DMK Alliance,77057,15.68,22448.0,Landslide
+Region_141,INC,DMK Alliance,73693,15.91,22225.0,Landslide
+Region_176,DMDK,AIADMK Alliance,78871,15.46,22188.0,Landslide
+Region_35,MNM,Others,63264,17.08,22103.0,Landslide
+Region_112,BJP,NDA,68281,16.36,21913.0,Landslide
+Region_208,AIADMK,AIADMK Alliance,60316,17.34,21673.0,Landslide
+Region_149,INC,DMK Alliance,57566,17.8,21631.0,Landslide
+Region_21,DMDK,AIADMK Alliance,63189,16.85,21531.0,Landslide
+Region_220,DMDK,AIADMK Alliance,57709,17.7,21473.0,Landslide
+Region_150,PMK,NDA,59050,17.45,21443.0,Landslide
+Region_82,TVK,Others,79944,15.16,21338.0,Landslide
+Region_26,INC,DMK Alliance,59982,17.19,21212.0,Landslide
+Region_99,DMK,DMK Alliance,68730,16.03,21100.0,Landslide
+Region_57,BJP,NDA,75899,15.39,21098.0,Landslide
+Region_31,DMDK,AIADMK Alliance,75657,15.4,21082.0,Landslide
+Region_75,DMDK,AIADMK Alliance,77074,15.25,20919.0,Landslide
+Region_10,MNM,Others,60394,16.99,20903.0,Landslide
+Region_171,AIADMK,AIADMK Alliance,65798,16.28,20896.0,Landslide
+Region_212,MNM,Others,64338,16.43,20819.0,Landslide
+Region_223,DMK,DMK Alliance,72636,15.47,20480.0,Landslide
+Region_194,NTK,Others,75818,15.15,20225.0,Landslide
+Region_44,AIADMK,AIADMK Alliance,72468,15.37,20067.0,Landslide
+Region_206,DMDK,AIADMK Alliance,72157,15.37,20005.0,Landslide
+Region_24,PMK,NDA,68168,15.71,19966.0,Comfortable
+Region_53,DMK,DMK Alliance,78017,14.9,19830.0,Comfortable
+Region_28,AIADMK,AIADMK Alliance,77557,14.91,19745.0,Comfortable
+Region_80,PMK,NDA,57085,16.94,19642.0,Comfortable
+Region_143,INC,DMK Alliance,59478,16.52,19479.0,Comfortable
+Region_142,BJP,NDA,77231,14.85,19441.0,Comfortable
+Region_38,DMDK,AIADMK Alliance,76772,14.84,19308.0,Comfortable
+Region_94,MNM,Others,78056,14.71,19080.0,Comfortable
+Region_196,TVK,Others,49643,17.88,18790.0,Comfortable
+Region_238,DMDK,AIADMK Alliance,77339,14.67,18751.0,Comfortable
+Region_156,INC,DMK Alliance,65380,15.52,18566.0,Comfortable
+Region_46,BJP,NDA,42062,19.86,18532.0,Comfortable
+Region_58,DMDK,AIADMK Alliance,72057,14.88,18250.0,Comfortable
+Region_36,DMDK,AIADMK Alliance,71820,14.82,17970.0,Comfortable
+Region_8,MNM,Others,77245,14.05,16159.0,Comfortable
+Region_113,MNM,Others,50730,16.24,16016.0,Comfortable
+Region_18,DMDK,AIADMK Alliance,79339,13.82,15555.0,Comfortable
+Region_64,NTK,Others,50047,16.0,15296.0,Comfortable
+Region_145,TVK,Others,79497,13.65,14781.0,Comfortable
+Region_210,DMDK,AIADMK Alliance,70831,13.56,12808.0,Comfortable
+Region_106,DMK,DMK Alliance,38421,15.16,10255.0,Comfortable
